@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://ba8ygy3eekdro"]
+
+[ext_resource type="Script" uid="uid://hja5vwkd0sju" path="res://PlayerMoveMent.gd" id="1_7c1qw"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_aptys"]
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_u7udb"]
+size = Vector2(32, 64)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ybtrs"]
+size = Vector2(26, 26)
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_ybtrs"]
+size = Vector2(190, 190)
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_u7udb"]
+bounce = 171.95
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_u7udb"]
+size = Vector2(177, 179)
+
+[node name="Node2D" type="Node2D" unique_id=2123105195]
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=849078024]
+script = ExtResource("1_7c1qw")
+
+[node name="Sprite2D" type="Sprite2D" parent="CharacterBody2D" unique_id=959974701]
+material = SubResource("CanvasItemMaterial_aptys")
+texture = SubResource("PlaceholderTexture2D_u7udb")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=1976626698]
+position = Vector2(1, 1)
+shape = SubResource("RectangleShape2D_ybtrs")
+
+[node name="Camera2D" type="Camera2D" parent="CharacterBody2D" unique_id=1998392451]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1225087851]
+position = Vector2(254.5, -71.5)
+texture = SubResource("PlaceholderTexture2D_ybtrs")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Sprite2D" unique_id=466855834]
+physics_material_override = SubResource("PhysicsMaterial_u7udb")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Sprite2D/StaticBody2D" unique_id=1824858804]
+shape = SubResource("RectangleShape2D_u7udb")

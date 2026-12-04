@@ -15,7 +15,7 @@ function SuperMarioPage() {
 
   return (
     <main>
-      <div id="supermario-game-container" ref={gameContainerRef}>
+      <div id="supermario-game-container" ref={gameContainerRef} type="module">
         <div>
           <h1 className="MainWelcome">Super Mario Bros!</h1>
         </div>
